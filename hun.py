@@ -20,7 +20,7 @@ FFMPEG_BIN = "./tiny/ffmpeg"
 # 🔥 filter.txt
 FILTER_FILE = "./filter.txt"
 # 🔥 GitHub repo (✅ تم التعديل هنا)
-REPO = "hallelahbab-bit/Gant"
+REPO = "lamoolala507-create/Aa"
 # 🔥 temp
 SHM = "/dev/shm" if os.path.exists("/dev/shm") else "/tmp"
 CURRENT = f"{SHM}/current.wav"
